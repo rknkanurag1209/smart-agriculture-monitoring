@@ -1,0 +1,7 @@
+"Check","Status"
+"Farm Primary Key","PASS"
+"Field Primary Key","PASS"
+"Foreign Key Relationship","PASS"
+"Farm Area Constraint","PASS"
+"Field Area Constraint","PASS"
+"Farm-Field Area Allocation","PASS"

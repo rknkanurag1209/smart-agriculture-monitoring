@@ -1,0 +1,5 @@
+"farm_id","farm_name","location","total_area_acres","field_id","field_name","area_acres","soil_type"
+"F001","Green Valley Farm","Chennai",15,"FLD001","North Field",5,"Loamy"
+"F001","Green Valley Farm","Chennai",15,"FLD002","South Field",10,"Clay"
+"F002","Sunrise Farm","Kanchipuram",20,"FLD003","East Field",8,"Sandy"
+"F002","Sunrise Farm","Kanchipuram",20,"FLD004","West Field",12,"Loamy"
