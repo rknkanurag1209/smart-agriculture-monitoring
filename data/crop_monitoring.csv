@@ -1,0 +1,6 @@
+"observation_id","field_id","date","growth_stage","health_index"
+"O001","FLD001","2026-12-14","Flowering",87
+"O002","FLD002","2026-12-16","Fruiting",83
+"O003","FLD003","2026-11-29","Maturity",78
+"O004","FLD004","2026-12-12","Fruiting",90
+"O005","FLD002","2026-12-20","Seedling",90

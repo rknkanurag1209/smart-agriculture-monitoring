@@ -1,0 +1,4 @@
+"weather_id","farm_id","observation_date","temperature_C","rainfall_mm","humidity_percent"
+"W001","F001","2026-12-04",27.2,34,86
+"W002","F002","2026-12-04",27.8,28.5,84
+"W003","F003","2026-12-05",27,39.5,88
